@@ -1,2 +1,2 @@
-# primer-repositorio
+# primer-github
 primer repositorio
